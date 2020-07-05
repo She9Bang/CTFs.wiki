@@ -1,0 +1,1 @@
+![](https://www.usna.edu/Users/cs/wcbrown/courses/si110AY13S/lec/l01/img/gifar.png)
